@@ -2,6 +2,8 @@
 
 *Your unofficial companion app for the NuviaTech Instruments NuMobRAMS device - for cases like a blackout, and so on...*
 
+<img src="SMARboM_PEI2CSV_Converter.png" alt="Bruntálská zubatá žába :-D" width="800"/>
+
 ## Overview
 
 `SMARboM PEI2CSV_Converter` is a standalone C++17 CLI utility for Windows (also runnable under Wine on Linux and compilable natively on Linux). It batch-converts binary NuMobRAMS `*.pei` / `*.PEI` measurement files from an `input` folder into comma-separated `*.csv` files in an `output` folder named `<original_name>_<first_epoch>.csv`, leaving input files untouched.
