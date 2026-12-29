@@ -8,6 +8,18 @@
 
 `SMARboM PEI2CSV_Converter` is a standalone C++17 CLI utility for Windows (also runnable under Wine on Linux and compilable natively on Linux). It batch-converts binary NuMobRAMS `*.pei` / `*.PEI` measurement files from an `input` folder into comma-separated `*.csv` files in an `output` folder named `<original_name>_<first_epoch>.csv`, leaving input files untouched.
 
+
+## Download
+
+**Release:** [SMARboM_PEI2CSV_Converter.zip 759 KB](https://github.com/juhele/radioactivity_tools/blob/main/SMARboM_PEI2CSV_Converter/SMARboM_PEI2CSV_Converter.zip) (includes binary files for Windows and GNU/Linux)
+
+SMARboM_PEI2CSV_Converter - GNU/Linux binary
+
+SMARboM_PEI2CSV_Converter.desktop - desktop shortcut for GNU/Linux binary
+
+SMARboM_PEI2CSV_Converter.exe - Windows binary (no shortcut needed, just double click)
+
+
 ## Features
 
 - **Dynamic PEI binary parser**: Reads each file's embedded ASCII `BEGIN ... END` header (up to the `0x1A` separator) to determine channel offsets, types, and scaling constants automatically. Works seamlessly across firmware/schema revisions (e.g., files with or without the `HDOP` column, extra channels, or spectrum arrays).
