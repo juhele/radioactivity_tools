@@ -35,6 +35,12 @@ Epoch,Lat,Lon,ader_microsvh
 1750146534,49.2005465,16.6104366,0.1050
 ```
 
+## DEMO data (Bruntál)
+
+<img src="zubata_zaba.png" alt="Bruntálská zubatá žába :-D" width="96"/>
+
+
+
 ## Usage
 
 1. Place one or more `.pei` / `.PEI` files into the `input` folder next to `SMARboM_PEI2CSV_Converter.exe`.
