@@ -57,6 +57,7 @@ Epoch,Lat,Lon,ader_microsvh
 
 DEMO data are available – these are real data in the binary *.pei format (from NuviaTech Instruments' NuMobRAMS system), but shifted to a different location and a simulated measurement route (Bruntál, Czech Republic) with a different measurement date – April 1st! :-D (License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA))
 
+**Download:** [DEMO_data_NuMobRAMS_Bruntal.zip 45.2 KB](https://github.com/juhele/radioactivity_tools/blob/main/SMARboM_PEI2CSV_Converter/DEMO_data_NuMobRAMS_Bruntal.zip)
 
 ## Usage
 
