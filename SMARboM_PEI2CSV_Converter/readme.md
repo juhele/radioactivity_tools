@@ -39,6 +39,7 @@ Epoch,Lat,Lon,ader_microsvh
 
 <img src="zubata_zaba.png" alt="Bruntálská zubatá žába :-D" width="96"/>
 
+DEMO data are available – these are real data in the binary *.pei format (from NuviaTech Instruments' NuMobRAMS system), but shifted to a different location and measurement route (Bruntál, Czech Republic) with a different measurement date – April 1st! :-D
 
 
 ## Usage
