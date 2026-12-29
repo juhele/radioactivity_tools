@@ -1,4 +1,4 @@
-# SMARboM PEI2CSV_Converter
+# SMARboM PEI2CSV Converter
 
 *Your unofficial companion app for the NuviaTech Instruments NuMobRAMS device - for cases like a blackout, and so on...*
 
