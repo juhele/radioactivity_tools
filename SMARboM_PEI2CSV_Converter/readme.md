@@ -31,6 +31,8 @@ SMARboM_PEI2CSV_Converter.exe - Windows binary (no shortcut needed, just double 
 
 ## Output CSV Format
 
+The data output has been optimized to include only essential information and has been minimized as much as possible for transmission over low-bandwidth data links.
+
 Standard comma-separated CSV (`,` delimiter, `.` decimal separator) with the following columns:
 
 | Column | Description | Format / Calculation |
